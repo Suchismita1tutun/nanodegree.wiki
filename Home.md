@@ -3,7 +3,7 @@
 ## AlexNet(2012)
 * Introduced Relu activation function which prevented vanishing gradient problem. They used Relu activation after every convulational layer and fully connected layer.
 * Introduced dropout to solve the overfittig problem taht may occur if the data is too homogeneous
-* Introduced data augmentation which  significantly increase the diversity of data available for training models, without actually collecting new data, thus enabling convolutional neural networks to classify objects even when they are placed in different orientations.
+* Introduced data augmentation which  significantly increased the diversity of data available for training models, without actually collecting new data, thus enabling convolutional neural networks to classify objects even when they are placed in different orientations.
 * It was a deeper network with 8 layers — 5 convolutional and 3 fully-connected layer and total having 60M parameters.
 
 #### Architecture Diagram
